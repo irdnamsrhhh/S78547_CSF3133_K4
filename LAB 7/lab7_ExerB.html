@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KampusFit Club Membership</title>
+
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+
+    <!-- Link External JavaScript -->
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- BANNER SECTION -->
+    <header class="banner" id="about">
+
+        <img src="banner.jpg" alt="KampusFit fitness activities">
+
+        <div class="banner-text">
+            <h1>KampusFit Club</h1>
+            <p>Stronger Together, Healthier Forever!</p>
+        </div>
+
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section">
+
+        <h2>About Our Club</h2>
+
+        <p>
+            Welcome to KampusFit Club! We are a student fitness
+            community dedicated to promoting a healthy and
+            active lifestyle among university students.
+        </p>
+
+        <p>
+            Join us for exciting fitness activities, group
+            workouts and fun experiences while making new friends.
+        </p>
+
+    </section>
+
+    <!-- COACH PROFILE SECTION -->
+    <section id="coach" class="coach-section">
+
+        <h2>Meet Our Coach</h2>
+
+        <div class="profile-card">
+
+            <img src="coach.jpg" alt="Fitness Coach" class="coach-img">
+
+            <h3>Coach Johnny</h3>
+
+            <h4>Certified Fitness Trainer</h4>
+
+            <p>
+                Coach Johnny is passionate about helping students
+                achieve their fitness goals through effective
+                training and motivation.
+            </p>
+
+            <!-- SOCIAL MEDIA LINKS -->
+            <div class="social-links">
+
+                <a href="https://www.instagram.com/" target="_blank">
+                    Instagram
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank">
+                    Facebook
+                </a>
+
+                <a href="https://www.tiktok.com/" target="_blank">
+                    TikTok
+                </a>
+
+            </div>
+
+            <button type="button" class="contact-btn"
+                    onclick="window.location.href='mailto:coach@kampusfit.com'">
+                Contact Coach
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- JOIN MEMBERSHIP FORM SECTION -->
+    <section id="join" class="join-section">
+
+        <h2>Join KampusFit Club</h2>
+
+        <div class="form-container">
+
+            <!-- PROGRESS BAR -->
+            <h3>Registration Progress</h3>
+
+            <p id="progress-text">0% Completed</p>
+
+            <div class="progress-container">
+
+                <div class="progress-bar" id="progress-bar"></div>
+
+            </div>
+
+            <!-- MEMBERSHIP FORM -->
+            <form id="membership-form">
+
+                <!-- NAME FIELD -->
+                <label for="name">Full Name</label>
+
+                <input type="text" id="name"
+                       name="name" placeholder="Enter your name"
+                       required>
+
+                <!-- EMAIL FIELD -->
+                <label for="email">Email Address</label>
+
+                <input type="email" id="email"
+                       name="email" placeholder="Enter your email"
+                       required>
+
+                <!-- PHONE FIELD -->
+                <label for="phone">Phone Number</label>
+
+                <input type="tel" id="phone"
+                       name="phone" placeholder="Enter your phone number"
+                       required>
+
+                <!-- ACTIVITY SELECTION -->
+                <label for="activity">Preferred Activity</label>
+
+                <select id="activity" name="activity" required>
+
+                    <option value="">Select an activity</option>
+
+                    <option value="Gym Workout">Gym Workout</option>
+
+                    <option value="Yoga">Yoga</option>
+
+                    <option value="Zumba">Zumba</option>
+
+                    <option value="Running">Running</option>
+
+                </select>
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" id="submit-btn">
+                    Submit Registration
+                </button>
+
+                <p id="success-message"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+
+        <p>
+            © 2026 KampusFit Club.
+            All Rights Reserved.
+        </p>
+
+        <p>Stay Active, Stay Healthy!</p>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+
+    <!--
+    PART 1: ERRORS AND CORRECTIONS
+
+    Error 1 (Original Line 37): Wrong class name "slides".
+    Corrected to "slide".
+
+    Error 2 (Original Line 43): Incorrect array index.
+    Corrected slides[slideIndex] to slides[slideIndex - 1].
+
+    Error 3 (Original Line 44): setTimeout called the function immediately.
+    Corrected to setTimeout(showSlides, 3000).
+
+    Error 4 (Original Line 49): Incorrect ID capitalization "Join".
+    Corrected to "join".
+
+    Error 5 (Original Line 52): Progress width missing percentage unit.
+    Corrected to progress + "%".
+
+    Error 6 (Original Line 56): Missing dot in querySelector.
+    Corrected to querySelectorAll(".collapsible").
+
+    Error 7 (Original Line 59): Used assignment (=) instead of toggle logic.
+    Corrected using classList.toggle().
+
+    Error 8 (Original Line 60): FAQ panel logic was incorrect.
+    Corrected to open and close independently.
+
+    Error 9: CSS and JavaScript slide class mismatch.
+    Corrected by using "slide" consistently.
+    -->
+
+    <!-- PART 2: VERTICAL SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#registration">Registration</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- BANNER SECTION -->
+    <header class="banner" id="home">
+        <img src="banner.jpg" alt="Students cleaning the beach">
+        <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <main class="page-content">
+
+        <!-- SLIDESHOW SECTION -->
+        <section id="gallery" class="section">
+            <h2>Volunteer Activities</h2>
+
+            <div class="slideshow">
+                <div class="slide">
+                    <img src="photo1.jpg" alt="Beach clean-up">
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg" alt="Tree planting">
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg" alt="Recycling booth">
+                </div>
+            </div>
+        </section>
+
+        <!-- REGISTRATION PROGRESS SECTION -->
+        <section id="registration" class="section">
+
+            <h2>Volunteer Registration Progress</h2>
+
+            <p id="progress-text">0% registered</p>
+
+            <div class="progress-container"
+                 id="progress-track"
+                 role="progressbar"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+
+                <div class="progress-bar" id="bar"></div>
+
+            </div>
+
+            <div class="button-group">
+                <button id="join" type="button">
+                    Join as Volunteer
+                </button>
+
+                <button id="reset" type="button">
+                    Reset
+                </button>
+            </div>
+
+            <p id="registration-message"></p>
+
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section id="faq" class="section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <!-- FAQ 1 -->
+            <button class="collapsible" type="button"
+                    aria-expanded="false">
+                Who can join?
+            </button>
+
+            <div class="content">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <!-- FAQ 2 -->
+            <button class="collapsible" type="button"
+                    aria-expanded="false">
+                What should I bring?
+            </button>
+
+            <div class="content">
+                <p>Please bring a reusable water bottle, a hat,
+                   and comfortable clothing.</p>
+            </div>
+
+            <!-- FAQ 3 -->
+            <button class="collapsible" type="button"
+                    aria-expanded="false">
+                Do I need previous volunteering experience?
+            </button>
+
+            <div class="content">
+                <p>No previous experience is needed.
+                   Everyone is welcome to participate.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <p>EcoKampus Volunteer Day |
+           Let's make our campus greener.</p>
+    </footer>
+
+</body>
+</html>
