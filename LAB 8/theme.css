@@ -1,0 +1,344 @@
+/* 1. Import Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+
+/* 2. Customize Bootstrap Theme Variables */
+
+:root {
+    --brand: #FF5722;
+    --brand-dark: #212529;
+    --brand-hover: #E64A19;
+    --brand-light: #FFF3ED;
+
+    --bs-primary: #FF5722;
+    --bs-primary-rgb: 255, 87, 34;
+    --bs-body-font-family: 'Roboto', sans-serif;
+    --bs-body-color: #212529;
+}
+
+
+/* 3. General Page Styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--bs-body-font-family);
+    background-color: #ffffff;
+}
+
+section,
+header {
+    scroll-margin-top: 75px;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+/* 4. Navigation Bar */
+
+.navbar {
+    background-color: var(--brand-dark);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--brand);
+}
+
+.navbar-brand:hover {
+    color: #ffffff;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+    margin: 0 8px;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    color: var(--brand);
+}
+
+.navbar .nav-link.active {
+    border-bottom: 2px solid var(--brand);
+}
+
+
+/* 5. Hero Header and Background Image */
+
+.hero {
+    min-height: 450px;
+
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)
+    ), url("../images/hero.jpg");
+
+    background-color: var(--brand-dark);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+    padding: 60px 15px;
+}
+
+.hero h1 {
+    font-weight: 700;
+    text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+
+/* 6. Customize Bootstrap Primary Buttons */
+
+.btn-primary {
+    --bs-btn-color: #212529;
+    --bs-btn-bg: #FF5722;
+    --bs-btn-border-color: #FF5722;
+
+    --bs-btn-hover-color: #212529;
+    --bs-btn-hover-bg: #E64A19;
+    --bs-btn-hover-border-color: #E64A19;
+
+    --bs-btn-active-color: #212529;
+    --bs-btn-active-bg: #E64A19;
+    --bs-btn-active-border-color: #E64A19;
+
+    --bs-btn-focus-shadow-rgb: 255, 87, 34;
+
+    --bs-btn-disabled-color: #212529;
+    --bs-btn-disabled-bg: #FF5722;
+    --bs-btn-disabled-border-color: #FF5722;
+
+    font-weight: 600;
+    padding: 10px 20px;
+}
+
+
+/* 7. Section Headings */
+
+.section-title {
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--brand);
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+
+/* 8. Product Section */
+
+#products {
+    background-color: #f8f9fa;
+}
+
+.product-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    background-color: #eeeeee;
+}
+
+
+/* 9. Product Card Styling */
+
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s,
+                box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.card-text {
+    color: #666666;
+}
+
+.product-price {
+    color: #C43D12;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+
+/* 10. Contact Form */
+
+#contact {
+    background-color: var(--brand-light);
+}
+
+.contact-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.form-control:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(255, 87, 34, 0.2);
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* 11. Shopping Cart Modal */
+
+.modal-header {
+    background-color: var(--brand-dark);
+    color: #ffffff;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-title {
+    font-weight: 600;
+}
+
+.list-group-item {
+    padding: 15px;
+}
+
+
+/* 12. Toast Notification */
+
+.toast-header {
+    background-color: var(--brand);
+    color: #212529;
+}
+
+.toast-body {
+    background-color: #ffffff;
+    color: var(--brand-dark);
+}
+
+.toast-container {
+    z-index: 1090;
+}
+
+
+/* 13. Footer Styling */
+
+footer {
+    background-color: #212529;
+    color: #ffffff;
+    padding: 20px;
+}
+
+footer h5 {
+    color: var(--brand);
+    font-weight: 600;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--brand);
+}
+
+footer hr {
+    border-color: #ffffff;
+}
+
+
+/* 14. Tablet Responsive Design */
+
+@media (max-width: 991px) {
+
+    .navbar .btn-outline-light {
+        margin-top: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+}
+
+
+/* 15. Mobile Responsive Design */
+
+@media (max-width: 767px) {
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+}
